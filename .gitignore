@@ -1,0 +1,17 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+data/dataset_part_2.csv
+data/dataset_part_3.csv
+data/rockets.json
+data/launchpads.json
+data/payloads.json
+data/cores.json
+data/API_call_spacex_api.json
+data/spacex_launch_geo.csv
+data/dataset_part_1.csv
+data/DS0701_dataset_part_2.csv
+data/Spacex.csv
+data/spacex_launch_dash.csv
+results/*.sqlite

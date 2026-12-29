@@ -1,0 +1,62 @@
+{
+  "http": {
+    "/": 200,
+    "/_dash-layout": 200,
+    "/_dash-dependencies": 200
+  },
+  "callbacks": 2,
+  "filter_tests": [
+    {
+      "site": "ALL",
+      "range": [
+        0,
+        10000
+      ],
+      "scatter_points": 56,
+      "pie_values": [
+        7,
+        3,
+        10,
+        4
+      ],
+      "pie_labels": [
+        "CCAFS LC-40",
+        "CCAFS SLC-40",
+        "KSC LC-39A",
+        "VAFB SLC-4E"
+      ]
+    },
+    {
+      "site": "KSC LC-39A",
+      "range": [
+        0,
+        10000
+      ],
+      "scatter_points": 13,
+      "pie_values": [
+        10,
+        3
+      ],
+      "pie_labels": [
+        "Successful",
+        "Not successful"
+      ]
+    },
+    {
+      "site": "KSC LC-39A",
+      "range": [
+        1000,
+        5000
+      ],
+      "scatter_points": 8,
+      "pie_values": [
+        10,
+        3
+      ],
+      "pie_labels": [
+        "Successful",
+        "Not successful"
+      ]
+    }
+  ]
+}

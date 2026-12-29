@@ -1,0 +1,47 @@
+{
+  "sites": [
+    {
+      "index": 0,
+      "Launch Site": "CCAFS LC-40",
+      "Lat": 28.56230197,
+      "Long": -80.57735648,
+      "sum": 7,
+      "count": 26
+    },
+    {
+      "index": 1,
+      "Launch Site": "CCAFS SLC-40",
+      "Lat": 28.56319718,
+      "Long": -80.57682003,
+      "sum": 3,
+      "count": 7
+    },
+    {
+      "index": 2,
+      "Launch Site": "KSC LC-39A",
+      "Lat": 28.57325457,
+      "Long": -80.64689529,
+      "sum": 10,
+      "count": 13
+    },
+    {
+      "index": 3,
+      "Launch Site": "VAFB SLC-4E",
+      "Lat": 34.63283416,
+      "Long": -120.6107455,
+      "sum": 4,
+      "count": 10
+    }
+  ],
+  "markers": 56,
+  "distance_example_km": 0.5797581813109574,
+  "origin": [
+    28.56230197,
+    -80.57735648
+  ],
+  "endpoint": [
+    28.56367,
+    -80.57163
+  ],
+  "endpoint_qualification": "IBM example point, not verified closest coastline"
+}

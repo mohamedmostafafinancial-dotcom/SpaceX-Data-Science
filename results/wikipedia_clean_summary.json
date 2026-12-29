@@ -1,0 +1,75 @@
+{
+  "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Falcon_9_and_Falcon_Heavy_launches&oldid=1027686922",
+  "access_method": "Read-only browser DOM extraction of visible historical wikitable cells; first 9 past-launch tables, 10 cells and purely numeric flight number.",
+  "scope": "Numbered primary flight rows only; source revision 9 June 2021. Excludes narrative rows, secondary payload-only rows and future flights. Separate from IBM 101-row SQL snapshot and 90-row ML data.",
+  "rows": 121,
+  "raw_columns": 10,
+  "duplicate_flight_numbers": 0,
+  "start_date": "2010-06-04",
+  "end_date": "2021-06-06",
+  "numeric_payloads": 116,
+  "missing_or_classified_payloads": 5,
+  "landing_successes": 80,
+  "landing_outcome_counts": {
+    "Success (drone ship)": 64,
+    "No attempt": 22,
+    "Success (ground pad)": 16,
+    "Failure (drone ship)": 8,
+    "Controlled (ocean)": 5,
+    "Failure (parachute)": 2,
+    "Uncontrolled (ocean)": 2,
+    "Precluded (drone ship)": 1,
+    "Failure (ground pad)": 1
+  },
+  "year_counts": {
+    "2010": {
+      "successes": 0,
+      "launches": 2
+    },
+    "2011": {
+      "successes": 0,
+      "launches": 0
+    },
+    "2012": {
+      "successes": 0,
+      "launches": 2
+    },
+    "2013": {
+      "successes": 0,
+      "launches": 3
+    },
+    "2014": {
+      "successes": 0,
+      "launches": 6
+    },
+    "2015": {
+      "successes": 1,
+      "launches": 7
+    },
+    "2016": {
+      "successes": 5,
+      "launches": 8
+    },
+    "2017": {
+      "successes": 14,
+      "launches": 18
+    },
+    "2018": {
+      "successes": 10,
+      "launches": 20
+    },
+    "2019": {
+      "successes": 10,
+      "launches": 11
+    },
+    "2020": {
+      "successes": 23,
+      "launches": 26
+    },
+    "2021": {
+      "successes": 17,
+      "launches": 18
+    }
+  },
+  "attribution": "Wikipedia contributors, List of Falcon 9 and Falcon Heavy launches (revision 1027686922); CC BY-SA 4.0."
+}

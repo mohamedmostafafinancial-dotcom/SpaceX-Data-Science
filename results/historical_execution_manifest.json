@@ -1,0 +1,59 @@
+[
+  {
+    "notebook": "01_API_Data_Collection.ipynb",
+    "executed_code_cells": 6,
+    "errors": 0,
+    "seconds": 0.14,
+    "original_executed_sha256": "faa9c5471adc5eae13f7277c84fe8f6534f77503186756b8b43c3d3babddbd09",
+    "public_copy_sha256": "faa9c5471adc5eae13f7277c84fe8f6534f77503186756b8b43c3d3babddbd09"
+  },
+  {
+    "notebook": "02_Historical_Web_Collection.ipynb",
+    "executed_code_cells": 6,
+    "errors": 0,
+    "seconds": 0.65,
+    "original_executed_sha256": "cd047b00fb942a4aeb08b0b91fbb0f2bc254d9a1cedb243505caf87deb8230f0",
+    "public_copy_sha256": "cd047b00fb942a4aeb08b0b91fbb0f2bc254d9a1cedb243505caf87deb8230f0"
+  },
+  {
+    "notebook": "03_Data_Wrangling.ipynb",
+    "executed_code_cells": 5,
+    "errors": 0,
+    "seconds": 0.12,
+    "original_executed_sha256": "e0c3b756c74c4d0f837b81bef7cf3345fbb5c7328957b8e8af547b8605b8dc71",
+    "public_copy_sha256": "e0c3b756c74c4d0f837b81bef7cf3345fbb5c7328957b8e8af547b8605b8dc71"
+  },
+  {
+    "notebook": "04_SQL_Exploratory_Analysis.ipynb",
+    "executed_code_cells": 13,
+    "errors": 0,
+    "seconds": 0.09,
+    "original_executed_sha256": "a6851b7f8e00fba486626521ff446d55bf14a3b9638d016d8f9dd06fdf89dce1",
+    "public_copy_sha256": "a6851b7f8e00fba486626521ff446d55bf14a3b9638d016d8f9dd06fdf89dce1"
+  },
+  {
+    "notebook": "05_Visual_Exploratory_Analysis.ipynb",
+    "executed_code_cells": 8,
+    "errors": 0,
+    "seconds": 1.44,
+    "original_executed_sha256": "3305633b0907f20ec99a67153ccb3ee793e7530615e3e109e75f4f3b03a3f229",
+    "public_copy_sha256": "3305633b0907f20ec99a67153ccb3ee793e7530615e3e109e75f4f3b03a3f229"
+  },
+  {
+    "notebook": "06_Interactive_Maps_and_Dashboard.ipynb",
+    "executed_code_cells": 8,
+    "errors": 0,
+    "seconds": 2.87,
+    "original_executed_sha256": "fe57d9f58a6eece76b5e7821ca54c90a91ea398d7e8b813b76ec6ebb831dd4c0",
+    "public_copy_sha256": "5a6c39be210e485f6f58f11a88ad87ec906f88ed880fa1d5af330cfcc148068d",
+    "public_copy_change": "Removed local environment path from serialized notebook display output."
+  },
+  {
+    "notebook": "07_Machine_Learning_Landing_Prediction.ipynb",
+    "executed_code_cells": 8,
+    "errors": 0,
+    "seconds": 17.53,
+    "original_executed_sha256": "ab69015843b92f4f2c92d7b79efdb1449cafd1e003020d5b86b58d08c114db0d",
+    "public_copy_sha256": "ab69015843b92f4f2c92d7b79efdb1449cafd1e003020d5b86b58d08c114db0d"
+  }
+]
